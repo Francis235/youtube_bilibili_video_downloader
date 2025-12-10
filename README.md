@@ -67,9 +67,8 @@ sudo apt install ffmpeg
 # 从 https://ffmpeg.org/download.html 下载
 ```
 
-## 提起音频
+## 提取音频
 可以使用ffmpeg提取.wav音频
 ```bash
-ffmpeg -y -i input.mp4 -vn -acodec pcm_s16le -ar 16000 -ac 1 -loglevel error output.wav
 ffmpeg -y -i input.mp4 -vn -acodec pcm_s16le -ar 16000 -ac 1 -loglevel error output.wav
 ```
